@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> 此插件已迁至 [Criogaid/pi-extensions 的 pi-openai-ws 目录](https://github.com/Criogaid/pi-extensions/tree/main/packages/pi-openai-ws)。后续更新、使用说明和问题反馈请前往新仓库。
+>
+> Development has moved to [pi-openai-ws in Criogaid/pi-extensions](https://github.com/Criogaid/pi-extensions/tree/main/packages/pi-openai-ws). Please use the new repository for updates, installation instructions and issues.
+
 <div align="center">
   <h1>pi-openai-ws</h1>
   <p>
